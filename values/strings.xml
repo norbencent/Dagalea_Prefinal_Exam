@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My_Prefinal_exam_Dagalea</string>
+    <string name="wallet_balance">Wallet balance</string>
+    <string name="refer_earn"><![CDATA[Refer & Earn]]></string>
+    <string name="cash_in">Cash In</string>
+    <string name="send">Send</string>
+    <string name="email">Norbencent</string>
+</resources>
